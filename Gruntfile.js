@@ -82,6 +82,19 @@ module.exports = function(grunt) {
 		},
 
 		/**
+		 * Copy files to dist folder
+		 */
+		copy: {
+			fonts: {
+				expand: true,
+				flatten: true,
+				src: './bower_components/components-font-awesome/fonts/*',
+				dest: 'fonts/',
+				filter: 'isFile'
+			}
+		},
+
+		/**
 		 * Configure watch to auto update
 		 */
 		watch: {
@@ -93,7 +106,7 @@ module.exports = function(grunt) {
 					'css/**/*.css',
 					'dist/**/*.css'
 				],
-				tasks: [ 'less', 'cssmin' ],
+				tasks: [ 'less', 'cssmin', 'copy:fonts' ],
 				options: {
 					atBegin: true
 				}
@@ -104,6 +117,7 @@ module.exports = function(grunt) {
 	// CSS distribution task.
 	grunt.loadNpmTasks('grunt-contrib-less');
 	grunt.loadNpmTasks('grunt-contrib-cssmin');
+	grunt.loadNpmTasks('grunt-contrib-copy');
 	grunt.loadNpmTasks('grunt-contrib-watch');
 
 	// Default task.
