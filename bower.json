@@ -1,0 +1,27 @@
+{
+  "name": "hover-pocket",
+  "version": "0.1",
+  "homepage": "https://github.com/mavisland/hover-pocket",
+  "authors": [
+    "Tanju Yildiz <ben@tanjuyildiz.com>"
+  ],
+  "description": "A collection of some subtle and modern caption hover effects. Easily apply to your own elements, modify or just use for inspiration. Available in CSS and LESS.",
+  "moduleType": [
+    "amd",
+    "globals",
+    "node"
+  ],
+  "license": "MIT",
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "test",
+    "tests"
+  ],
+  "dependencies": {
+    "bootstrap": "~3.3.5",
+    "jquery": "~2.1.4",
+    "modernizr": "~2.8.3"
+  }
+}
