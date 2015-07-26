@@ -1,0 +1,113 @@
+// Effect #1
+
+@hover-effect-01-inner-bg-color: rgba(255, 255, 255, 0);
+
+.hover.hover--effect-1 {
+	.hover__inner {
+		overflow: hidden;
+		background: @hover-effect-01-inner-bg-color;
+		img {
+			border-radius: 0;
+			-webkit-transition: -webkit-transform 600ms ease 0s, border-radius 600ms ease 0s;
+			-moz-transition:    -moz-transform 600ms ease 0s, border-radius 600ms ease 0s;
+			-ms-transition:     -ms-transform 600ms ease 0s, border-radius 600ms ease 0s;
+			-o-transition:      -o-transform 600ms ease 0s, border-radius 600ms ease 0s;
+			transition:         transform 600ms ease 0s, border-radius 600ms ease 0s;
+			-webkit-transform: scale(1,1) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+			-moz-transform:    scale(1,1) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+			-ms-transform:     scale(1,1) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+			-o-transform:      scale(1,1) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+			transform:         scale(1,1) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+			.transform-origin(center center);
+		}
+
+		&:hover,
+		&:focus {
+			img {
+				border-radius: 0;
+				-webkit-transform: scale(1.2,1.2) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(-5deg);
+				-moz-transform:    scale(1.2,1.2) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(-5deg);
+				-ms-transform:     scale(1.2,1.2) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(-5deg);
+				-o-transform:      scale(1.2,1.2) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(-5deg);
+				transform:         scale(1.2,1.2) perspective(400px) rotateX(0deg) rotateY(0deg) rotateZ(-5deg);
+			}
+
+			.hover__content-wrapper {
+				.square(100%);
+				top: 0;
+				bottom: 0;
+				left: 0;
+				right: 0;
+				opacity: 1;
+			}
+
+			.hover__content {
+				border-radius: 0;
+			}
+		}
+	}
+
+	.hover__content-wrapper {
+		padding: 0px;
+		top: 0;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		.square(100%);
+		.transition(~'opacity 600ms ease 0s, border-radius 600ms ease 0s');
+		.transform-origin(center center);
+		opacity: 0;
+	}
+
+	.hover__content {
+		background: rgba(0, 0, 0, 0.72);
+		border-radius: 0;
+		.text-left();
+	}
+
+	.hover__content-title {
+		&,
+		&:hover,
+		&:focus,
+		&:visited {
+			color: #ffffff !important;
+			font-size: 14px;
+			font-weight: bold;
+			line-height: 18px;
+			.text-uppercase();
+			text-decoration: none;
+		}
+	}
+
+	.hover__content-excerpt {
+		color: #ffffff !important;
+		font-size: 10px;
+		line-height: 14px;
+	}
+
+	.hover__content-categories {
+		&,
+		a {
+			color: #ffffff !important;
+			font-size: 12px;
+			line-height: 16px;
+			text-decoration: none;
+		}
+	}
+
+	.hover__content-share {
+		a {
+			border-radius: 50%;
+			color: #ffffff !important;
+			font-size: 14px;
+			line-height: 14px;
+			text-decoration: none;
+
+			&:hover,
+			&:focus {
+				background-color: #ffffff;
+				color: #000000 !important;
+			}
+		}
+	}
+}
