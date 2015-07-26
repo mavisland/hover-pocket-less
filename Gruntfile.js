@@ -28,9 +28,6 @@ module.exports = function(grunt) {
 			dev: {
 				options: {
 					paths: [ "src" ],
-					sourceMap: true,
-					sourceMapURL: 'screen.css.map',
-					sourceMapFilename: 'css/screen.css.map'
 				},
 				files: {
 					'css/screen.css': 'src/screen.less'
@@ -40,9 +37,6 @@ module.exports = function(grunt) {
 				options: {
 					paths: [ "less" ],
 					cleancss: true,
-					sourceMap: true,
-					sourceMapURL: 'hover-pocket.css.map',
-					sourceMapFilename: 'dist/hover-pocket.css.map'
 				},
 				files: {
 					'dist/hover-pocket.css': 'less/hover-pocket.less'
@@ -61,7 +55,6 @@ module.exports = function(grunt) {
 				options: {
 					compatibility: 'ie8',
 					keepSpecialComments: '1',
-					sourceMap: true,
 					advanced: false
 				},
 				files: {
@@ -72,7 +65,6 @@ module.exports = function(grunt) {
 				options: {
 					compatibility: 'ie8',
 					keepSpecialComments: '1',
-					sourceMap: true,
 					advanced: false
 				},
 				files: {
