@@ -1,18 +1,17 @@
 // Effect #2
-@effect-02-inner-bg-color:      rgba(255, 255, 255, 0);
-@effect-02-content-bg-color:      rgba(255, 255, 255, 0);
-@effect-02-content-text-color:      rgba(255, 255, 255, 0);
-@effect-02-content-wrapper-height:      rgba(255, 255, 255, 0);
-@effect-02-content-title-color:      rgba(255, 255, 255, 0);
-@effect-02-content-title-font-size:      rgba(255, 255, 255, 0);
-@effect-02-content-share-bg-color:      rgba(255, 255, 255, 0);
-@effect-02-content-share-color:      rgba(255, 255, 255, 0);
-@effect-02-content-share-hover-bg-color:      rgba(255, 255, 255, 0);
-@effect-02-content-share-hover-color:      rgba(255, 255, 255, 0);
-@effect-02-content-share-font-size:      rgba(255, 255, 255, 0);
-@effect-02-transition-duration: 500ms;
-
-
+@effect-02-inner-bg-color:                   rgba(255,255,255,0);
+@effect-02-content-bg-color:                 rgba(0,0,0,.5);
+@effect-02-content-text-color:               #ffffff !important;
+@effect-02-content-wrapper-height:           118px;
+@effect-02-content-title-color:              #ffffff !important;
+@effect-02-content-title-font-size:          14px;
+@effect-02-content-share-bg-color:           transparent;
+@effect-02-content-share-color:              #ffffff !important;
+@effect-02-content-share-hover-bg-color:     #ffffff;
+@effect-02-content-share-hover-color:        #000000 !important;
+@effect-02-content-share-font-size:          12px;
+@effect-02-content-share-line-height:        12px;
+@effect-02-transition-duration:              500ms;
 
 .hover.hover--effect-2 {
 	.hover__inner {
@@ -20,48 +19,31 @@
 		overflow: hidden;
 
 		img {
-			-moz-transition: -moz-transform 500ms ease 0s, border-radius 500ms ease 0s;
-			-o-transition: -o-transform 500ms ease 0s, border-radius 500ms ease 0s;
-			-webkit-transition: -webkit-transform 500ms ease 0s, border-radius 500ms ease 0s;
-			-ms-transition: -ms-transform 500ms ease 0s, border-radius 500ms ease 0s;
-			transition: transform 500ms ease 0s, border-radius 500ms ease 0s;
-			-moz-transform: scale(1.2,1.2);
-			-o-transform: scale(1.2,1.2);
-			-webkit-transform: scale(1.2,1.2);
-			-ms-transform: scale(1.2,1.2);
-			transform: scale(1.2,1.2);
-			transform-origin: center center;
-			-ms-transform-origin: center center;
-			-moz-transform-origin: center center;
-			-o-transform-origin: center center;
-			-webkit-transform-origin: center center;
 			border-radius: 0;
+			-webkit-transition: -webkit-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+			-moz-transition:       -moz-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+			-ms-transition:         -ms-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+			-o-transition:           -o-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+			transition:                 transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+			.scale(1.2,1.2);
+			.transform-origin(center center);
 		}
 
 		&:hover,
 		&:focus {
 			img {
-				-moz-transform: scale(1,1);
-				-o-transform: scale(1,1);
-				-webkit-transform: scale(1,1);
-				-ms-transform: scale(1,1);
-				transform: scale(1,1);
 				border-radius: 0;
+				.scale(1,1);
 			}
 
 			.hover__content-wrapper {
-				opacity: 1;
 				top: auto;
+				bottom: 0;
 				left: 0;
 				right: 0;
-				bottom: 0;
-				height: 118px;
-				width: 100%;
-				-moz-transform: translate3d(0,0,0);
-				-o-transform: translate3d(0,0,0);
-				-webkit-transform: translate3d(0,0,0);
-				-ms-transform: translate3d(0,0,0);
-				transform: translate3d(0,0,0);
+				.size(100%,@effect-02-content-wrapper-height);
+				.translate3d(0,0,0);
+				opacity: 1;
 			}
 
 			.hover__content {
@@ -71,35 +53,26 @@
 	}
 
 	.hover__content-wrapper {
-		opacity: 1;
 		padding: 0px;
-		-moz-transition: -moz-transform 500ms ease 0s, border-radius 500ms ease 0s;
-		-o-transition: -o-transform 500ms ease 0s, border-radius 500ms ease 0s;
-		-webkit-transition: -webkit-transform 500ms ease 0s, border-radius 500ms ease 0s;
-		-ms-transition: -ms-transform 500ms ease 0s, border-radius 500ms ease 0s;
-		transition: transform 500ms ease 0s, border-radius 500ms ease 0s;
-		-moz-transform: translate3d(0%,100%,0);
-		-o-transform: translate3d(0%,100%,0);
-		-webkit-transform: translate3d(0%,100%,0);
-		-ms-transform: translate3d(0%,100%,0);
-		transform: translate3d(0%,100%,0);
-		transform-origin: center center;
-		-ms-transform-origin: center center;
-		-moz-transform-origin: center center;
-		-o-transform-origin: center center;
-		-webkit-transform-origin: center center;
 		top: auto;
+		bottom: 0;
 		left: 0;
 		right: 0;
-		bottom: 0;
-		height: 118px;
-		width: 100%;
+		.size(100%,@effect-02-content-wrapper-height);
+		-webkit-transition: -webkit-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+		-moz-transition:       -moz-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+		-ms-transition:         -ms-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+		-o-transition:           -o-transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+		transition:                 transform @effect-02-transition-duration ease 0s, border-radius @effect-02-transition-duration ease 0s;
+		.translate3d(0%,100%,0);
+		.transform-origin(center center);
+		opacity: 1;
 	}
 
 	.hover__content {
-		background: rgba(0, 0, 0, 0.49);
-		text-align: right;
+		background: @effect-02-content-bg-color;
 		border-radius: 0;
+		.text-right();
 	}
 
 	.hover__content-title {
@@ -107,10 +80,10 @@
 		&:hover,
 		&:focus,
 		&:visited {
-			font-size: 14px;
-			line-height: 18px;
-			color: #ffffff !important;
+			color: @effect-02-content-title-color;
+			font-size: @effect-02-content-title-font-size;
 			font-weight: bold;
+			line-height: 18px;
 			text-decoration: none;
 		}
 	}
@@ -120,22 +93,24 @@
 		a {
 			font-size: 12px;
 			line-height: 16px;
-			color: #ffffff !important;
+			color: @effect-02-content-text-color;
 			text-decoration: none;
 		}
 	}
 
 	.hover__content-share {
 		a {
-			font-size: 12px;
-			line-height: 12px;
-			color: #ffffff !important;
-			text-decoration: none;
+			background-color: @effect-02-content-share-bg-color;
 			border-radius: 15%;
+			color: @effect-02-content-share-color;
+			font-size: @effect-02-content-share-font-size;
+			line-height: @effect-02-content-share-line-height;
+			text-decoration: none;
 
 			&:hover,
 			&:focus {
-				color: #ffffff !important;
+				background-color: @effect-02-content-share-hover-bg-color;
+				color: @effect-02-content-share-hover-color;
 			}
 		}
 	}
