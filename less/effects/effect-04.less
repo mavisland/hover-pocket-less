@@ -1,0 +1,115 @@
+// Effect #4
+@effect-04-inner-bg-color:                   rgba(255,255,255,0);
+
+@effect-04-content-bg-color:                 rgba(0,0,0,0);
+@effect-04-content-text-color:               #ffffff !important;
+
+@effect-04-content-wrapper-height:           100%;
+@effect-04-content-wrapper-width:            100%;
+
+@effect-04-content-title-color:              #ffffff !important;
+@effect-04-content-title-font-size:          18px;
+@effect-04-content-title-line-height:        22px;
+
+@effect-04-content-excerpt-color:            #ffffff !important;
+@effect-04-content-excerpt-font-size:        12px;
+@effect-04-content-excerpt-line-height:      16px;
+
+@effect-04-content-share-text-color:         #ffffff !important;
+@effect-04-content-share-hover-color:        #ffffff !important;
+@effect-04-content-share-font-size:          14px;
+@effect-04-content-share-line-height:        14px;
+
+@effect-04-transition-duration:              400ms;
+
+.hover--effect-4 {
+	.hover__inner {
+		background: @effect-04-inner-bg-color;
+		overflow: hidden;
+
+		img {
+			border-radius: 0;
+			-webkit-transition: border-radius @effect-04-transition-duration ease 0s;
+			-moz-transition:    border-radius @effect-04-transition-duration ease 0s;
+			-ms-transition:     border-radius @effect-04-transition-duration ease 0s;
+			-o-transition:      border-radius @effect-04-transition-duration ease 0s;
+			transition:         border-radius @effect-04-transition-duration ease 0s;
+			.transform-origin(center center);
+		}
+
+		&:hover,
+		&:focus {
+			img,
+			.hover__content {
+				border-radius: 0;
+			}
+
+			.hover__content-wrapper {
+				top: 0;
+				bottom: 0;
+				left: 0;
+				right: 0;
+				.size(@effect-04-content-wrapper-width,@effect-04-content-wrapper-height);
+				.translate3d(0,0,0);
+				opacity: 1;
+			}
+		}
+	}
+
+	.hover__content-wrapper {
+		padding: 0px;
+		top: 0;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		.size(@effect-04-content-wrapper-width,@effect-04-content-wrapper-height);
+		-webkit-transition: -webkit-transform 400ms ease 0s, opacity 400ms ease 0s, border-radius 400ms ease 0s;
+		-moz-transition:       -moz-transform 400ms ease 0s, opacity 400ms ease 0s, border-radius 400ms ease 0s;
+		-ms-transition:         -ms-transform 400ms ease 0s, opacity 400ms ease 0s, border-radius 400ms ease 0s;
+		-o-transition:           -o-transform 400ms ease 0s, opacity 400ms ease 0s, border-radius 400ms ease 0s;
+		transition:                 transform 400ms ease 0s, opacity 400ms ease 0s, border-radius 400ms ease 0s;
+		.translate3d(-100%,0%,0);
+		.transform-origin(center center);
+		opacity: 0;
+	}
+
+	.hover__content {
+		background: @effect-04-content-bg-color;
+		border-radius: 0;
+		.text-center();
+	}
+
+	.hover__content-title {
+		&,
+		&:hover,
+		&:focus,
+		&:visited {
+			color: @effect-04-content-title-color;
+			font-size: @effect-04-content-title-font-size;
+			font-weight: bold;
+			line-height: @effect-04-content-title-line-height;
+			text-decoration: none;
+			.text-uppercase();
+		}
+	}
+
+	.hover__content-excerpt {
+		color: @effect-04-content-excerpt-color;
+		font-size: @effect-04-content-excerpt-font-size;
+		line-height: @effect-04-content-excerpt-line-height;
+	}
+
+	.hover__content-share {
+		a {
+			color: @effect-04-content-share-text-color;
+			font-size: @effect-04-content-share-font-size;
+			line-height: @effect-04-content-share-line-height;
+			text-decoration: none;
+
+			&:hover,
+			&:focus {
+				color: @effect-04-content-share-hover-color;
+			}
+		}
+	}
+}
