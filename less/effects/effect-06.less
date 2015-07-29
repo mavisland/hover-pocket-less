@@ -1,0 +1,99 @@
+// Effect #5
+@effect-06-overlay-bg-color:                 rgba(255, 255, 255, 0.6);
+
+@effect-06-content-bg-color:                 rgba(0,0,0,0);
+@effect-06-content-text-color:               #000000;
+
+@effect-06-content-title-color:              #000000;
+@effect-06-content-title-font-size:          18px;
+@effect-06-content-title-line-height:        22px;
+
+@effect-06-content-excerpt-color:            #000000;
+@effect-06-content-excerpt-font-size:        12px;
+@effect-06-content-excerpt-line-height:      16px;
+
+@effect-06-content-share-text-color:         #000000;
+@effect-06-content-share-hover-color:        #ffffff;
+@effect-06-content-share-font-size:          14px;
+@effect-06-content-share-line-height:        14px;
+
+@effect-06-transition-duration:              700ms;
+
+.hover--effect-6 {
+	.text-left();
+
+	.hover__inner {
+		overflow: hidden;
+
+		&:hover,
+		&:focus {
+			.hover__overlay,
+			.hover__content-wrapper {
+				opacity: 1;
+			}
+
+			.hover__content-wrapper {
+				.translate3d(0,0,0);
+			}
+		}
+	}
+
+	.hover__overlay {
+		background: @effect-06-overlay-bg-color;
+		.transition(opacity @effect-06-transition-duration ease 0s);
+	}
+
+	.hover__content-wrapper {
+		padding: 0px;
+		-webkit-transition: -webkit-transform @effect-06-transition-duration ease 0s, opacity @effect-06-transition-duration ease 0s;
+		   -moz-transition:    -moz-transform @effect-06-transition-duration ease 0s, opacity @effect-06-transition-duration ease 0s;
+		    -ms-transition:     -ms-transform @effect-06-transition-duration ease 0s, opacity @effect-06-transition-duration ease 0s;
+		     -o-transition:      -o-transform @effect-06-transition-duration ease 0s, opacity @effect-06-transition-duration ease 0s;
+		        transition:         transform @effect-06-transition-duration ease 0s, opacity @effect-06-transition-duration ease 0s;
+		.translate3d(0%,100%,0);
+	}
+
+	.hover__overlay,
+	.hover__content-wrapper {
+		.transform-origin(center center);
+		opacity: 0;
+	}
+
+	.hover__content {
+		background: @effect-06-content-bg-color;
+		color: @effect-06-content-text-color;
+		.text-center();
+	}
+
+	.hover__content-title {
+		&,
+		&:hover,
+		&:focus {
+			color: @effect-06-content-title-color;
+			font-size: @effect-06-content-title-font-size;
+			font-weight: bold;
+			line-height: @effect-06-content-title-line-height;
+			.text-uppercase();
+		}
+	}
+
+	.hover__content-excerpt {
+		color: @effect-06-content-excerpt-color;
+		font-size: @effect-06-content-excerpt-font-size;
+		line-height: @effect-06-content-excerpt-line-height;
+		.text-clip(6,96px);
+	}
+
+	.hover__content-share {
+		a {
+			color: @effect-06-content-share-text-color;
+			font-size: @effect-06-content-share-font-size;
+			line-height: @effect-06-content-share-line-height;
+
+			&:hover,
+			&:focus {
+				color: @effect-06-content-share-hover-color;
+			}
+		}
+	}
+}
