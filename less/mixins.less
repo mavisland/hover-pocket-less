@@ -39,3 +39,13 @@
       -ms-transform-origin: @origin; // IE9 only
           transform-origin: @origin;
 }
+
+// Text Clipping
+.text-clip(@line: 5; @max-height: 70px) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-box-orient: vertical;
+    display: -webkit-box;
+    -webkit-line-clamp: @line;
+    max-height: @max-height;
+}
