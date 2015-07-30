@@ -1,0 +1,84 @@
+// Effect #7
+@effect-07-content-bg-color:                 rgba(255,255,255,.9);
+@effect-07-content-text-color:               #000000;
+
+@effect-07-content-title-color:              #000000;
+@effect-07-content-title-font-size:          18px;
+@effect-07-content-title-line-height:        22px;
+
+@effect-07-content-excerpt-color:            #000000;
+@effect-07-content-excerpt-font-size:        12px;
+@effect-07-content-excerpt-line-height:      16px;
+
+@effect-07-content-share-text-color:         #000000;
+@effect-07-content-share-hover-color:        #ffffff;
+@effect-07-content-share-font-size:          14px;
+@effect-07-content-share-line-height:        14px;
+
+@effect-07-transition-duration:              700ms;
+
+.hover--effect-7 {
+	.text-left();
+
+	.hover__inner {
+		overflow: hidden;
+
+		&:hover,
+		&:focus {
+			.hover__content-wrapper {
+				.translate3d(0,0,0);
+				opacity: 1;
+			}
+		}
+	}
+
+	.hover__content-wrapper {
+		padding: 0px;
+		-webkit-transition: -webkit-transform @effect-07-transition-duration ease 0s;
+		   -moz-transition:    -moz-transform @effect-07-transition-duration ease 0s;
+		    -ms-transition:     -ms-transform @effect-07-transition-duration ease 0s;
+		     -o-transition:      -o-transform @effect-07-transition-duration ease 0s;
+		        transition:         transform @effect-07-transition-duration ease 0s;
+		.translate3d(100%,-100%,0);
+		.transform-origin(center center);
+		opacity: 1;
+	}
+
+	.hover__content {
+		background: @effect-07-content-bg-color;
+		color: @effect-07-content-text-color;
+		.text-center();
+	}
+
+	.hover__content-title {
+		&,
+		&:hover,
+		&:focus {
+			color: @effect-07-content-title-color;
+			font-size: @effect-07-content-title-font-size;
+			font-weight: bold;
+			line-height: @effect-07-content-title-line-height;
+			.text-uppercase();
+		}
+	}
+
+	.hover__content-excerpt {
+		color: @effect-07-content-excerpt-color;
+		font-size: @effect-07-content-excerpt-font-size;
+		line-height: @effect-07-content-excerpt-line-height;
+		.text-clip(6,96px);
+	}
+
+	.hover__content-share {
+		a {
+			color: @effect-07-content-share-text-color;
+			font-size: @effect-07-content-share-font-size;
+			line-height: @effect-07-content-share-line-height;
+
+			&:hover,
+			&:focus {
+				color: @effect-07-content-share-hover-color;
+			}
+		}
+	}
+}

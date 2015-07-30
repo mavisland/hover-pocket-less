@@ -659,3 +659,64 @@
 .hover--effect-6 .hover__content-share a:focus {
   color: #ffffff;
 }
+.hover--effect-7 {
+  text-align: left;
+}
+.hover--effect-7 .hover__inner {
+  overflow: hidden;
+}
+.hover--effect-7 .hover__inner:hover .hover__content-wrapper,
+.hover--effect-7 .hover__inner:focus .hover__content-wrapper {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+.hover--effect-7 .hover__content-wrapper {
+  padding: 0px;
+  -webkit-transition: -webkit-transform 700ms ease 0s;
+  -moz-transition: -moz-transform 700ms ease 0s;
+  -ms-transition: -ms-transform 700ms ease 0s;
+  -o-transition: -o-transform 700ms ease 0s;
+  transition: transform 700ms ease 0s;
+  -webkit-transform: translate3d(100%, -100%, 0);
+  transform: translate3d(100%, -100%, 0);
+  -webkit-transform-origin: center center;
+  -moz-transform-origin: center center;
+  -ms-transform-origin: center center;
+  transform-origin: center center;
+  opacity: 1;
+}
+.hover--effect-7 .hover__content {
+  background: rgba(255, 255, 255, 0.9);
+  color: #000000;
+  text-align: center;
+}
+.hover--effect-7 .hover__content-title,
+.hover--effect-7 .hover__content-title:hover,
+.hover--effect-7 .hover__content-title:focus {
+  color: #000000;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 22px;
+  text-transform: uppercase;
+}
+.hover--effect-7 .hover__content-excerpt {
+  color: #000000;
+  font-size: 12px;
+  line-height: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  max-height: 96px;
+}
+.hover--effect-7 .hover__content-share a {
+  color: #000000;
+  font-size: 14px;
+  line-height: 14px;
+}
+.hover--effect-7 .hover__content-share a:hover,
+.hover--effect-7 .hover__content-share a:focus {
+  color: #ffffff;
+}
